@@ -1,0 +1,40 @@
+body {
+    background-color: #50a1f1;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+
+h1 {
+    color: #0d0de1;
+    margin-bottom: 30px;
+}
+
+/* Style untuk navigasi */
+nav {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+    display: inline-block;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Mengubah link menjadi model tombol */
+nav a {
+    text-decoration: none; /* MENGHILANGKAN GARIS BIRU */
+    color: white;
+    background-color: #0d0de1;
+    padding: 10px 20px;
+    margin: 0 10px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: all 0.3s ease; /* Biar halus pas di-hover */
+    display: inline-block;
+}
+
+/* Efek saat kursor diarahkan ke tombol (Hover) */
+nav a:hover {
+    background-color: #0505a1;
+    transform: translateY(-3px); /* Tombol agak naik dikit */
+    box-shadow: 0 4px 12px rgba(13, 13, 225, 0.3);
+}
